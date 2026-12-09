@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Aarthika — national karate athlete and data science student." />
+  <title>Aarthika — Karate Athlete &amp; Data Science Student</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Living ASCII portrait (fixed background) -->
+  <canvas id="wallpaper" aria-label="Living ASCII portrait of Aarthika"></canvas>
+  <div class="dim" aria-hidden="true"></div>
+
+  <!-- Hero caption (fades out as you scroll) -->
+  <main class="hero">
+    <p class="eyebrow">National Karate Athlete &times; Data Science Student</p>
+    <h1 class="name">Aarthika Upadhye</h1>
+    <nav class="links" aria-label="Portfolio sections">
+      <a href="#data-science">Data Science</a>
+      <a href="#karate">Karate</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </main>
+  <a class="scroll-cue" href="#career" aria-label="Scroll to career">scroll &darr;</a>
+
+  <!-- ===================== CAREER ===================== -->
+  <div class="hero-space" aria-hidden="true"></div>
+
+  <section id="career" class="career">
+    <header class="career-head reveal">
+      <p class="kicker">// two disciplines, one athlete</p>
+      <h2>Precision on the mat.<br />Precision in the data.</h2>
+      <p class="lead">
+        Aarthika is a national-level karate athlete and a data science student. She trains and
+        studies side by side &mdash; turning the same habits of discipline, repetition and calm
+        under pressure into podium-level performance and into models that work in the real world.
+      </p>
+    </header>
+
+    <div class="duo">
+      <!-- ---------- DATA SCIENCE ---------- -->
+      <article id="data-science" class="panel reveal" style="--d: .05s">
+        <p class="tag">01 &nbsp;/&nbsp; DATA SCIENCE</p>
+        <h3>Data Science Student</h3>
+        <p class="desc">
+          Building end-to-end machine learning systems &mdash; from raw time-series and satellite
+          data to forecasting models, live dashboards and chatbots that explain their own
+          predictions.
+        </p>
+
+        <div class="cards">
+          <div class="card">
+            <h4>RiverPulse</h4>
+            <p>
+              River water-quality forecasting. Time-series data from eight monitoring stations
+              around Pune, modelled with LSTM networks to predict the Water Quality Index (WQI)
+              and explored through an interactive Streamlit dashboard.
+            </p>
+            <ul class="chips"><li>LSTM</li><li>Time-series</li><li>Streamlit</li></ul>
+          </div>
+
+          <div class="card">
+            <h4>WeatherGPT</h4>
+            <p>
+              Weather intelligence from satellite data. An automated pipeline ingests real-time
+              satellite weather data, trains ML models to forecast what comes next, and answers
+              questions through a chatbot grounded in those predictions &mdash; every model
+              tested with accuracy metrics.
+            </p>
+            <ul class="chips"><li>ML forecasting</li><li>Chatbot</li><li>Automation</li></ul>
+          </div>
+        </div>
+
+        <p class="mini">TOOLKIT</p>
+        <ul class="chips big">
+          <li>Python</li><li>Machine Learning</li><li>Deep Learning</li>
+          <li>Time-Series</li><li>Data Visualisation</li><li>Streamlit</li>
+        </ul>
+      </article>
+
+      <!-- spine: the two paths run in parallel -->
+      <div class="spine reveal" aria-hidden="true"><span>&amp;</span></div>
+
+      <!-- ---------- KARATE ---------- -->
+      <article id="karate" class="panel reveal" style="--d: .18s">
+        <p class="tag">02 &nbsp;/&nbsp; KARATE</p>
+        <h3>National Karate Athlete</h3>
+        <p class="desc">
+          Competing at national level, where timing, strategy and nerve decide every bout. Years
+          of daily training have built the discipline, fitness and composure that carry over into
+          everything else she does.
+        </p>
+
+        <div class="stats">
+          <div><b>NATIONAL</b><span>level of competition</span></div>
+          <div><b>DAILY</b><span>training, rain or shine</span></div>
+        </div>
+
+        <div class="cards">
+          <div class="card">
+            <h4>Discipline</h4>
+            <p>Technique repeated until it is exact &mdash; stances, speed and control refined session after session.</p>
+          </div>
+          <div class="card">
+            <h4>Competition</h4>
+            <p>Representing at national events: reading opponents, making split-second decisions and staying calm when it counts.</p>
+          </div>
+          <div class="card">
+            <h4>Mindset</h4>
+            <p>Respect, resilience and focus. Win or learn &mdash; then bow, reset and go again.</p>
+          </div>
+        </div>
+
+        <!-- TODO (Aarthika): add medals / championships / belt rank as extra .card blocks above, e.g.
+             <div class="card"><h4>2025 &middot; National Championship</h4><p>Bronze medal, kumite −55 kg</p></div> -->
+      </article>
+    </div>
+
+    <!-- ---------- WHERE THEY MEET ---------- -->
+    <section class="meet reveal">
+      <p class="kicker">// where the two paths meet</p>
+      <div class="meet-grid">
+        <div><h4>Precision</h4><p>A clean kata and a clean model both come down to the smallest details.</p></div>
+        <div><h4>Iteration</h4><p>Train, review, refine. Whether it is a technique or a training run, progress is repetition.</p></div>
+        <div><h4>Composure</h4><p>Match day or deadline day &mdash; stay calm, trust the preparation, execute.</p></div>
+      </div>
+    </section>
+
+    <!-- ---------- CONTACT ---------- -->
+    <footer id="contact" class="contact reveal">
+      <h2>Let&rsquo;s connect.</h2>
+      <p class="lead">Collaborations, projects, or a conversation about data and sport &mdash; say hello.</p>
+      <!-- TODO: replace the # links with Aarthika's real email / LinkedIn / GitHub -->
+      <nav class="links">
+        <a href="#">Email</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+      </nav>
+      <p class="fine">&copy; 2026 Aarthika</p>
+    </footer>
+  </section>
+
+  <script src="portrait-data.js"></script>
+  <script src="wallpaper.js"></script>
+  <script src="portfolio.js"></script>
+</body>
+</html>
