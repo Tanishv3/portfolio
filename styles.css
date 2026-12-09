@@ -186,6 +186,8 @@ body {
 
 /* On the career page the nav links should be clickable everywhere */
 .contact .links a { color: #e8ecf2; }
+.contact .links { flex-wrap: wrap; }
+.contact .links a:focus-visible { outline: 2px solid #e8ecf2; outline-offset: 5px; }
 
 /* tablet / phone */
 @media (max-width: 980px) {
@@ -204,3 +206,27 @@ body {
 }
 
 .scroll-cue.gone { animation: none !important; opacity: 0 !important; pointer-events: none; }
+
+/* Achievement detail-page metadata. Homepage cards reuse the project-card styling. */
+.achievement-card .achievement-meta { font-size: 11px; letter-spacing: .13em; color: #aab3c0; margin-bottom: 8px; }
+
+/* Kala Setu case study: retain the existing monochrome visual language. */
+.kala-project { margin-top: clamp(48px, 9vh, 110px); scroll-margin-top: 24px; }
+.card .project-meta { font-size: 11px; letter-spacing: .13em; color: #aab3c0; margin-bottom: 8px; }
+.project-link { display: inline-block; font-size: 12px; margin-top: 16px; }
+.project-link:focus-visible { outline: 2px solid #e8ecf2; outline-offset: 5px; }
+.kala-pillars, .kala-support { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.kala-support { margin-top: 14px; }
+.kala-tech { margin: 12px 0 0; }
+.project-note { margin-top: 22px; font-size: 12px; line-height: 1.7; color: #aab3c0; }
+@media (max-width: 680px) {
+  .kala-pillars, .kala-support { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Entire project cards are real links, accessible without JavaScript. */
+.project-card { display: block; text-decoration: none; color: inherit; scroll-margin-top: 24px; }
+.project-card:focus-visible { outline: 2px solid #e8ecf2; outline-offset: 4px; }
+.project-card-cta { display: flex; justify-content: space-between; gap: 12px; align-items: center; color: #cfd6e0; padding-top: 12px; border-top: 1px solid rgba(255,255,255,.14); }
+.project-card-cta span { transition: transform .25s; }
+.project-card:hover .project-card-cta span, .project-card:focus-visible .project-card-cta span { transform: translateX(4px); }
+@media (prefers-reduced-motion: reduce) { .project-card, .project-card-cta span { transition: none; } }

@@ -18,6 +18,8 @@ This project brings a static portrait to life with flowing hair, animated eyes, 
 - **Synchronized Portfolio Caption** – The name, subtitle, and navigation move together with the cinematic camera and align beside the face on desktop; narrow screens keep the caption above the portrait.
 - **Responsive Design** – Canvas adjusts to different screen sizes.
 
+- **Portfolio Achievements** – Dedicated karate, NSS and youth representation sections, with responsive cards and navigation.
+
 ## 🛠️ Tech Stack
 
 - HTML5
@@ -127,3 +129,26 @@ Instead of simply displaying an image, it uses ASCII characters, animation, and 
 ## 📜 License
 
 No license has been specified for this project yet.
+
+
+## Featured project: Kala Setu 2047
+
+The portfolio includes a Kala Setu project card and linked case study covering Srujan, Setu Bazaar, Anubhav, Aarogya Setu, Setu Capital and the Impact Dashboard. This is a description of the team prototype, not a bundled or deployed Kala Setu application. Existing portrait animation, achievements and social links are unchanged.
+
+## Dedicated project case studies
+
+All three project cards on the homepage are clickable, opening standalone responsive pages in the same tab:
+- `projects/riverpulse.html`
+- `projects/weathergpt.html`
+- `projects/kala-setu.html`
+
+Each page includes an overview, workflow, technologies and related projects, with a back link to its homepage card. Case-study styles are in `projects/project-pages.css`. No additional dependencies or JavaScript are required for navigation. The full Kala Setu case study has been moved off the homepage. No live demo links or numerical results have been invented.
+
+## Dedicated achievement pages
+
+The Karate panel beside the Data Science projects contains three fully clickable achievement cards. Each opens a dedicated responsive page:
+- `achievements/karate.html`
+- `achievements/nss.html`
+- `achievements/youth-representation.html`
+
+All ten original milestones are preserved on the dedicated pages. The separate homepage Achievements section and navigation item have been removed; the Karate navigation link leads to the panel containing the three cards. Each detail page shares the existing project-page stylesheet and includes return links to its card and links to the other achievement pages. No new dependencies, certificates, photos or unprovided dates are added.

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Aarthika — national karate athlete and data science student." />
+  <meta name="description" content="Aarthika — national karate athlete, data science student and NSS Best Volunteer Awardee." />
   <title>Aarthika — Karate Athlete &amp; Data Science Student</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -34,7 +34,8 @@
       <p class="lead">
         Aarthika is a national-level karate athlete and a data science student. She trains and
         studies side by side &mdash; turning the same habits of discipline, repetition and calm
-        under pressure into podium-level performance and into models that work in the real world.
+        under pressure into podium-level performance and into models that work in the real world. Her commitment
+        extends beyond sport and technology through NSS volunteering and youth leadership.
       </p>
     </header>
 
@@ -50,7 +51,7 @@
         </p>
 
         <div class="cards">
-          <div class="card">
+          <a class="card project-card" id="riverpulse" href="projects/riverpulse.html" aria-label="Explore RiverPulse project">
             <h4>RiverPulse</h4>
             <p>
               River water-quality forecasting. Time-series data from eight monitoring stations
@@ -58,9 +59,10 @@
               and explored through an interactive Streamlit dashboard.
             </p>
             <ul class="chips"><li>LSTM</li><li>Time-series</li><li>Streamlit</li></ul>
-          </div>
+            <span class="project-link project-card-cta">Explore project <span aria-hidden="true">&rarr;</span></span>
+          </a>
 
-          <div class="card">
+          <a class="card project-card" id="weathergpt" href="projects/weathergpt.html" aria-label="Explore WeatherGPT project">
             <h4>WeatherGPT</h4>
             <p>
               Weather intelligence from satellite data. An automated pipeline ingests real-time
@@ -69,7 +71,19 @@
               tested with accuracy metrics.
             </p>
             <ul class="chips"><li>ML forecasting</li><li>Chatbot</li><li>Automation</li></ul>
-          </div>
+            <span class="project-link project-card-cta">Explore project <span aria-hidden="true">&rarr;</span></span>
+          </a>
+          <a class="card project-card" id="kala-setu" href="projects/kala-setu.html" aria-label="Explore Kala Setu 2047 project">
+            <p class="project-meta">FEATURED PROJECT &middot; VISION 2047</p>
+            <h4>Kala Setu 2047</h4>
+            <p>
+              A cultural and creative economy platform connecting artisans, tourists and
+              traditional knowledge with digital markets, authentic experiences and access to finance.
+              Designed as a prototype for an inclusive, innovation-driven India.
+            </p>
+            <ul class="chips"><li>React</li><li>Node.js</li><li>Express</li><li>QR Identity</li></ul>
+            <span class="project-link project-card-cta">Explore project <span aria-hidden="true">&rarr;</span></span>
+          </a>
         </div>
 
         <p class="mini">TOOLKIT</p>
@@ -94,26 +108,32 @@
 
         <div class="stats">
           <div><b>NATIONAL</b><span>level of competition</span></div>
-          <div><b>DAILY</b><span>training, rain or shine</span></div>
+          <div><b>2ND DAN</b><span>black belt</span></div>
         </div>
 
-        <div class="cards">
-          <div class="card">
-            <h4>Discipline</h4>
-            <p>Technique repeated until it is exact &mdash; stances, speed and control refined session after session.</p>
-          </div>
-          <div class="card">
-            <h4>Competition</h4>
-            <p>Representing at national events: reading opponents, making split-second decisions and staying calm when it counts.</p>
-          </div>
-          <div class="card">
-            <h4>Mindset</h4>
-            <p>Respect, resilience and focus. Win or learn &mdash; then bow, reset and go again.</p>
-          </div>
+        <div class="cards" aria-label="Karate, service and leadership achievements">
+          <a class="card project-card" id="karate-achievements" href="achievements/karate.html" aria-label="Explore karate achievements">
+            <p class="project-meta">01 / SPORT</p>
+            <h4>Karate Achievements</h4>
+            <p>Competitive karate, state-level success and national and university representation.</p>
+            <ul class="chips"><li>SGFI Gold</li><li>2nd Dan</li><li>National Level</li></ul>
+            <span class="project-link project-card-cta">Explore achievements <span aria-hidden="true">&rarr;</span></span>
+          </a>
+          <a class="card project-card" id="nss-achievements" href="achievements/nss.html" aria-label="Explore NSS and community service achievements">
+            <p class="project-meta">02 / SERVICE</p>
+            <h4>NSS &amp; Community Service</h4>
+            <p>Four years of volunteering, community service and public participation.</p>
+            <ul class="chips"><li>NSS Award 2025</li><li>Volunteering</li></ul>
+            <span class="project-link project-card-cta">Explore achievements <span aria-hidden="true">&rarr;</span></span>
+          </a>
+          <a class="card project-card" id="youth-achievements" href="achievements/youth-representation.html" aria-label="Explore youth representation achievements">
+            <p class="project-meta">03 / LEADERSHIP</p>
+            <h4>Youth Representation</h4>
+            <p>Youth dialogue, public participation and leadership representation.</p>
+            <ul class="chips"><li>VBYLD</li><li>MY Bharat</li><li>IMC</li></ul>
+            <span class="project-link project-card-cta">Explore achievements <span aria-hidden="true">&rarr;</span></span>
+          </a>
         </div>
-
-        <!-- TODO (Aarthika): add medals / championships / belt rank as extra .card blocks above, e.g.
-             <div class="card"><h4>2025 &middot; National Championship</h4><p>Bronze medal, kumite −55 kg</p></div> -->
       </article>
     </div>
 
@@ -131,11 +151,10 @@
     <footer id="contact" class="contact reveal">
       <h2>Let&rsquo;s connect.</h2>
       <p class="lead">Collaborations, projects, or a conversation about data and sport &mdash; say hello.</p>
-      <!-- TODO: replace the # links with Aarthika's real email / LinkedIn / GitHub -->
-      <nav class="links">
-        <a href="#">Email</a>
-        <a href="#">LinkedIn</a>
-        <a href="#">GitHub</a>
+      <nav class="links" aria-label="Social and contact links">
+        <a href="mailto:ku.aarthika3asu@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/aarthika-upadhye" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/aarthikaupadhye" target="_blank" rel="noopener noreferrer">GitHub</a>
       </nav>
       <p class="fine">&copy; 2026 Aarthika</p>
     </footer>
